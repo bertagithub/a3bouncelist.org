@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ratings Comparison — A3's Bounce List</title>
+  <meta name="description" content="Compare all trampoline park ratings side by side. Sortable table with autism-friendly scores.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav-logo">A3's Bounce List</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="ratings.html" class="active">Ratings</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<section class="hero" style="min-height:45vh; padding-top:120px;">
+  <div class="hero-content">
+    <h1>Ratings Table</h1>
+    <p class="hero-intro" style="margin-bottom:0;">All parks side by side. Click any column to sort. Find the best park for you.</p>
+  </div>
+</section>
+
+<section class="section section-cream">
+  <div class="section-inner">
+    <div class="ratings-wrap">
+      <p style="padding:1.2rem 1.5rem 0; color:var(--text-light); font-size:0.88rem; font-weight:600;">🤸 = 1 trampoline point  •  Click column headers to sort</p>
+      <div class="ratings-table-scroll">
+        <table class="ratings-table">
+          <thead>
+            <tr>
+              <th onclick="sortTable(0)">Park ↕</th>
+              <th onclick="sortTable(1)">Country ↕</th>
+              <th onclick="sortTable(2)">Bounce ↕</th>
+              <th onclick="sortTable(3)">Autism ↕</th>
+              <th onclick="sortTable(4)">Food ↕</th>
+              <th onclick="sortTable(5)">Facilities ↕</th>
+              <th onclick="sortTable(6)">Value ↕</th>
+              <th onclick="sortTable(7)">Experience ↕</th>
+              <th onclick="sortTable(8)">Overall ↕</th>
+            </tr>
+          </thead>
+          <tbody id="ratingsBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h3>A3's Bounce List</h3>
+      <p>Real reviews. Real bouncing. Autism-friendly ratings on every park.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Explore</h4>
+      <a href="index.html">Home</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="ratings.html">Ratings</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-links">
+      <h4>Countries</h4>
+      <a href="#">🇬🇧 United Kingdom</a>
+      <a href="#">🇫🇮 Finland</a>
+      <a href="#">🇸🇪 Sweden</a>
+      <a href="#">🇭🇺 Hungary</a>
+      <a href="#">🇦🇹 Austria</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 A3's Bounce List. All rights reserved.</span>
+    <span>Made with 🤸 and a lot of bouncing</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

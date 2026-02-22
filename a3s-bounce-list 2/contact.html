@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — A3's Bounce List</title>
+  <meta name="description" content="Get in touch with A3's Bounce List. Park recommendations, collaborations, or just saying hello.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav-logo">A3's Bounce List</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="ratings.html">Ratings</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Contact Split Layout -->
+<div class="contact-split">
+  <div class="contact-info">
+    <h1>Contact Us</h1>
+    <p>Whether you're a parent with a park to recommend, a trampoline park wanting to be reviewed, or a brand looking to collaborate — we're always happy to chat. Get in touch and we'll bounce back to you.</p>
+    <p style="margin-top:2rem; font-weight:700;">📧 [your email address]</p>
+  </div>
+  <div class="contact-form-wrap">
+    <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <div class="form-group">
+        <label>Name</label>
+        <div class="form-row">
+          <input type="text" name="first_name" placeholder="First Name" required>
+          <input type="text" name="last_name" placeholder="Last Name" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" name="email" placeholder="your@email.com" required>
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea name="message" placeholder="Tell us what's on your mind..." required></textarea>
+      </div>
+      <button type="submit" class="btn">Send</button>
+    </form>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h3>A3's Bounce List</h3>
+      <p>Real reviews. Real bouncing. Autism-friendly ratings on every park.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Explore</h4>
+      <a href="index.html">Home</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="ratings.html">Ratings</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-links">
+      <h4>Countries</h4>
+      <a href="#">🇬🇧 United Kingdom</a>
+      <a href="#">🇫🇮 Finland</a>
+      <a href="#">🇸🇪 Sweden</a>
+      <a href="#">🇭🇺 Hungary</a>
+      <a href="#">🇦🇹 Austria</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 A3's Bounce List. All rights reserved.</span>
+    <span>Made with 🤸 and a lot of bouncing</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
