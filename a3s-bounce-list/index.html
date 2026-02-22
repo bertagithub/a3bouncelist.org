@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A3's Bounce List — Honest Trampoline Park Reviews</title>
+  <meta name="description" content="Honest trampoline park reviews with autism-friendly ratings. A mother-and-son team reviewing parks across the UK and Europe.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Nav -->
+<nav class="nav">
+  <a href="index.html" class="nav-logo">A3's Bounce List</a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="ratings.html">Ratings</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>The trampoline park review site that tells you what it's actually like.</h1>
+    <p class="hero-intro">Welcome to A3's Bounce List — the honest, no-fluff guide to trampoline parks across Europe and beyond. We're a mother-and-son team who've spent nine years bouncing our way through parks in the UK, Finland, Austria, Hungary, and Sweden. A3 is autistic, so every review includes a dedicated autism-friendliness rating alongside honest verdicts on the bounce, the food, the facilities, and whether it's actually worth your money. Whether you're an autism family looking for a sensory-friendly day out or just a parent who wants to know if the café does more than soggy chips — we've got you covered.</p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="number">13+</div>
+        <div class="label">Parks Visited</div>
+      </div>
+      <div class="hero-stat">
+        <div class="number">6</div>
+        <div class="label">Countries</div>
+      </div>
+      <div class="hero-stat">
+        <div class="number">9</div>
+        <div class="label">Years Bouncing</div>
+      </div>
+    </div>
+    <a href="reviews.html" class="btn">Explore Reviews →</a>
+  </div>
+</section>
+
+<!-- Featured Reviews -->
+<section class="section section-cream">
+  <div class="section-inner">
+    <div class="section-header">
+      <h2>Top Rated Parks</h2>
+      <p>Our highest-scoring parks across all categories</p>
+    </div>
+    <div class="parks-grid" id="featuredParks"></div>
+    <div style="text-align:center; margin-top:2.5rem;">
+      <a href="reviews.html" class="btn-outline btn">See All Reviews →</a>
+    </div>
+  </div>
+</section>
+
+<!-- How We Rate -->
+<section class="section section-forest">
+  <div class="section-inner">
+    <div class="section-header section-header-center">
+      <h2>How We Score Every Park</h2>
+      <p>Six categories. Each scored 1–5 trampolines. No park pays for their review.</p>
+    </div>
+    <div class="rating-cats">
+      <div class="rating-cat">
+        <div class="rating-cat-icon">🤸</div>
+        <h4>The Bounce</h4>
+        <p>Zones, equipment, fun factor</p>
+      </div>
+      <div class="rating-cat">
+        <div class="rating-cat-icon">🧩</div>
+        <h4>Autism Friendliness</h4>
+        <p>Noise, sensory, staff awareness</p>
+      </div>
+      <div class="rating-cat">
+        <div class="rating-cat-icon">🍕</div>
+        <h4>Food & Drink</h4>
+        <p>Quality, price, allergy info</p>
+      </div>
+      <div class="rating-cat">
+        <div class="rating-cat-icon">🚻</div>
+        <h4>Facilities</h4>
+        <p>Cleanliness, parking, access</p>
+      </div>
+      <div class="rating-cat">
+        <div class="rating-cat-icon">💷</div>
+        <h4>Value for Money</h4>
+        <p>Price vs what you get</p>
+      </div>
+      <div class="rating-cat">
+        <div class="rating-cat-icon">⭐</div>
+        <h4>Overall Experience</h4>
+        <p>Staff, vibe, would we return?</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h3>A3's Bounce List</h3>
+      <p>Real reviews. Real bouncing. Autism-friendly ratings on every park. A mother-and-son team bouncing across Europe since 2016.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Explore</h4>
+      <a href="index.html">Home</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="ratings.html">Ratings</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-links">
+      <h4>Countries</h4>
+      <a href="#">🇬🇧 United Kingdom</a>
+      <a href="#">🇫🇮 Finland</a>
+      <a href="#">🇸🇪 Sweden</a>
+      <a href="#">🇭🇺 Hungary</a>
+      <a href="#">🇦🇹 Austria</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 A3's Bounce List. All rights reserved.</span>
+    <span>Made with 🤸 and a lot of bouncing</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
